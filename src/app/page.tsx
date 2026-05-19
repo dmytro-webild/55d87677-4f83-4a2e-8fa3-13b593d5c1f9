@@ -31,21 +31,13 @@ export default function LandingPage() {
       <NavbarStyleCentered
       navItems={[
         {
-          name: "Home",
-          id: "hero",
-        },
+          name: "Home",          id: "hero"},
         {
-          name: "About",
-          id: "about",
-        },
+          name: "About",          id: "about"},
         {
-          name: "Rooms",
-          id: "rooms",
-        },
+          name: "Rooms",          id: "rooms"},
         {
-          name: "Contact",
-          id: "contact",
-        },
+          name: "Contact",          id: "contact"},
       ]}
       brandName="Mountain Hotel Buea"
     />
@@ -54,47 +46,26 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroBillboardRotatedCarousel
       background={{
-        variant: "plain",
-      }}
+        variant: "plain"}}
       title="Experience Serenity Above the Clouds"
       description="Discover 4-star luxury nestled in the heart of the Buea mountains, where comfort meets the majesty of Cameroon's volcanic slopes."
       buttons={[
         {
-          text: "Book Your Stay",
-          href: "#contact",
-        },
+          text: "Book Your Stay",          href: "#contact"},
       ]}
       carouselItems={[
         {
-          id: "c1",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=12q9f0&_wi=1",
-          imageAlt: "Mountain View",
-        },
+          id: "c1",          imageSrc: "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=2070&auto=format&fit=crop",          imageAlt: "Mountain View"},
         {
-          id: "c2",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=tmg39l&_wi=1",
-          imageAlt: "Lounge",
-        },
+          id: "c2",          imageSrc: "https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=2070&auto=format&fit=crop",          imageAlt: "Lounge"},
         {
-          id: "c3",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ew4l2h&_wi=1",
-          imageAlt: "Valley",
-        },
+          id: "c3",          imageSrc: "https://images.unsplash.com/photo-1618773928121-c32242e63f39?q=80&w=2070&auto=format&fit=crop",          imageAlt: "Valley"},
         {
-          id: "c4",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ou2ou5&_wi=1",
-          imageAlt: "Summit",
-        },
+          id: "c4",          imageSrc: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=2070&auto=format&fit=crop",          imageAlt: "Summit"},
         {
-          id: "c5",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=njm5v8&_wi=1",
-          imageAlt: "Bathroom",
-        },
+          id: "c5",          imageSrc: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=2070&auto=format&fit=crop",          imageAlt: "Bathroom"},
         {
-          id: "c6",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=vi3u70",
-          imageAlt: "Trail",
-        },
+          id: "c6",          imageSrc: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=2071&auto=format&fit=crop",          imageAlt: "Trail"},
       ]}
     />
   </div>
@@ -105,9 +76,7 @@ export default function LandingPage() {
       title="Welcome to Mountain Hotel Buea"
       buttons={[
         {
-          text: "Learn More",
-          href: "#about",
-        },
+          text: "Learn More",          href: "#about"},
       ]}
     />
   </div>
@@ -120,41 +89,17 @@ export default function LandingPage() {
       useInvertedBackground={false}
       products={[
         {
-          id: "p1",
-          name: "Deluxe Room",
-          price: "$150/night",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=5rdg61",
-        },
+          id: "p1",          name: "Deluxe Room",          price: "$150/night",          imageSrc: "https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=2070&auto=format&fit=crop"},
         {
-          id: "p2",
-          name: "King Suite",
-          price: "$250/night",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=vqk5e2",
-        },
+          id: "p2",          name: "King Suite",          price: "$250/night",          imageSrc: "https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=2074&auto=format&fit=crop"},
         {
-          id: "p3",
-          name: "Mountain Suite",
-          price: "$300/night",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=a8fwq9",
-        },
+          id: "p3",          name: "Mountain Suite",          price: "$300/night",          imageSrc: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=2070&auto=format&fit=crop"},
         {
-          id: "p4",
-          name: "Standard Room",
-          price: "$120/night",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=rtynwb",
-        },
+          id: "p4",          name: "Standard Room",          price: "$120/night",          imageSrc: "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?q=80&w=2070&auto=format&fit=crop"},
         {
-          id: "p5",
-          name: "Family Suite",
-          price: "$280/night",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=7p743b",
-        },
+          id: "p5",          name: "Family Suite",          price: "$280/night",          imageSrc: "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?q=80&w=2070&auto=format&fit=crop"},
         {
-          id: "p6",
-          name: "VIP Suite",
-          price: "$450/night",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=7hpcs2",
-        },
+          id: "p6",          name: "VIP Suite",          price: "$450/night",          imageSrc: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?q=80&w=2070&auto=format&fit=crop"},
       ]}
       title="Our Accommodations"
       description="Luxurious rooms designed for comfort and panoramic mountain views."
@@ -168,39 +113,16 @@ export default function LandingPage() {
       useInvertedBackground={true}
       plans={[
         {
-          id: "sp1",
-          badge: "Popular",
-          price: "$500",
-          subtitle: "Weekend Getaway",
-          features: [
-            "2 Nights Stay",
-            "Guided Hiking",
-            "Full Board",
-          ],
+          id: "sp1",          badge: "Popular",          price: "$500",          subtitle: "Weekend Getaway",          features: [
+            "2 Nights Stay",            "Guided Hiking",            "Full Board"],
         },
         {
-          id: "sp2",
-          badge: "Luxury",
-          price: "$800",
-          subtitle: "Mountain Escape",
-          features: [
-            "3 Nights Stay",
-            "Spa Session",
-            "Private Tour",
-            "Gourmet Dining",
-          ],
+          id: "sp2",          badge: "Luxury",          price: "$800",          subtitle: "Mountain Escape",          features: [
+            "3 Nights Stay",            "Spa Session",            "Private Tour",            "Gourmet Dining"],
         },
         {
-          id: "sp3",
-          badge: "Adventure",
-          price: "$650",
-          subtitle: "Trekking Adventure",
-          features: [
-            "2 Nights Stay",
-            "Summit Guide",
-            "Gear Rental",
-            "Breakfast",
-          ],
+          id: "sp3",          badge: "Adventure",          price: "$650",          subtitle: "Trekking Adventure",          features: [
+            "2 Nights Stay",            "Summit Guide",            "Gear Rental",            "Breakfast"],
         },
       ]}
       title="Experience Packages"
@@ -214,60 +136,11 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         {
-          id: "t1",
-          name: "Sarah J.",
-          date: "Oct 2023",
-          title: "Amazing Views",
-          quote: "The view from the room was simply breathtaking. Truly the best spot in Buea.",
-          tag: "Guest",
-          avatarSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=59fkk7",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=12q9f0&_wi=2",
-          imageAlt: "smiling guest portrait",
-        },
+          id: "t1",          name: "Sarah J.",          date: "Oct 2023",          title: "Amazing Views",          quote: "The view from the room was simply breathtaking. Truly the best spot in Buea.",          tag: "Guest",          avatarSrc: "https://i.pravatar.cc/150?u=sarah",          imageSrc: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1976&auto=format&fit=crop",          imageAlt: "smiling guest portrait"},
         {
-          id: "t2",
-          name: "Michael B.",
-          date: "Sep 2023",
-          title: "Great Service",
-          quote: "Staff were attentive and helpful throughout our stay. Excellent food as well.",
-          tag: "Traveler",
-          avatarSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=wn1j04",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=tmg39l&_wi=2",
-          imageAlt: "smiling guest portrait",
-        },
+          id: "t2",          name: "Michael B.",          date: "Sep 2023",          title: "Great Service",          quote: "Staff were attentive and helpful throughout our stay. Excellent food as well.",          tag: "Traveler",          avatarSrc: "https://i.pravatar.cc/150?u=michael",          imageSrc: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1974&auto=format&fit=crop",          imageAlt: "smiling guest portrait"},
         {
-          id: "t3",
-          name: "Elena P.",
-          date: "Aug 2023",
-          title: "Perfect Retreat",
-          quote: "Such a peaceful atmosphere, exactly what I needed to escape the city.",
-          tag: "Guest",
-          avatarSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=89ujto",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ew4l2h&_wi=2",
-          imageAlt: "smiling guest portrait",
-        },
-        {
-          id: "t4",
-          name: "David W.",
-          date: "July 2023",
-          title: "Top Notch",
-          quote: "Everything from the bed to the bathroom felt high-end. 4 stars well earned.",
-          tag: "Business",
-          avatarSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=qyuc3q",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ou2ou5&_wi=2",
-          imageAlt: "smiling guest portrait",
-        },
-        {
-          id: "t5",
-          name: "Jane D.",
-          date: "June 2023",
-          title: "Lovely Stay",
-          quote: "Would definitely return for another mountain trek. Highly recommend.",
-          tag: "Traveler",
-          avatarSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=xmv7a9",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=njm5v8&_wi=2",
-          imageAlt: "smiling guest portrait",
-        },
+          id: "t3",          name: "Elena P.",          date: "Aug 2023",          title: "Perfect Retreat",          quote: "Such a peaceful atmosphere, exactly what I needed to escape the city.",          tag: "Guest",          avatarSrc: "https://i.pravatar.cc/150?u=elena",          imageSrc: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=2070&auto=format&fit=crop",          imageAlt: "smiling guest portrait"},
       ]}
       title="Guest Testimonials"
       description="What our guests say about their stay at Mountain Hotel Buea."
@@ -283,35 +156,11 @@ export default function LandingPage() {
       description="Insights and guides to your surroundings."
       blogs={[
         {
-          id: "b1",
-          category: "Trekking",
-          title: "Mount Cameroon Hiking Tips",
-          excerpt: "Prepare for the ultimate challenge with our guided trekking tips.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=oxnqck",
-          authorName: "Admin",
-          authorAvatar: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=1i95yb",
-          date: "Oct 1, 2023",
-        },
+          id: "b1",          category: "Trekking",          title: "Mount Cameroon Hiking Tips",          excerpt: "Prepare for the ultimate challenge with our guided trekking tips.",          imageSrc: "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?q=80&w=2076&auto=format&fit=crop",          authorName: "Admin",          authorAvatar: "https://i.pravatar.cc/150?u=admin",          date: "Oct 1, 2023"},
         {
-          id: "b2",
-          category: "Local",
-          title: "Best Local Dishes to Try",
-          excerpt: "Explore the rich culinary heritage of Buea and South West Cameroon.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=p3bo5a",
-          authorName: "Chef",
-          authorAvatar: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=8h3j6z",
-          date: "Sep 15, 2023",
-        },
+          id: "b2",          category: "Local",          title: "Best Local Dishes to Try",          excerpt: "Explore the rich culinary heritage of Buea and South West Cameroon.",          imageSrc: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=2070&auto=format&fit=crop",          authorName: "Chef",          authorAvatar: "https://i.pravatar.cc/150?u=chef",          date: "Sep 15, 2023"},
         {
-          id: "b3",
-          category: "History",
-          title: "Buea: The Historic Mountain Capital",
-          excerpt: "Discover the unique colonial and cultural history of our city.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ek3x2d",
-          authorName: "Admin",
-          authorAvatar: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=dey0y5",
-          date: "Aug 20, 2023",
-        },
+          id: "b3",          category: "History",          title: "Buea: The Historic Mountain Capital",          excerpt: "Discover the unique colonial and cultural history of our city.",          imageSrc: "https://images.unsplash.com/photo-1565156683709-753834a2fe51?q=80&w=2070&auto=format&fit=crop",          authorName: "Admin",          authorAvatar: "https://i.pravatar.cc/150?u=admin2",          date: "Aug 20, 2023"},
       ]}
     />
   </div>
@@ -323,38 +172,27 @@ export default function LandingPage() {
       description="Ready to experience the heights? Contact our reception to secure your room."
       inputs={[
         {
-          name: "name",
-          type: "text",
-          placeholder: "Your Name",
-          required: true,
+          name: "name",          type: "text",          placeholder: "Your Name",          required: true,
         },
         {
-          name: "email",
-          type: "email",
-          placeholder: "Your Email",
-          required: true,
+          name: "email",          type: "email",          placeholder: "Your Email",          required: true,
         },
       ]}
       textarea={{
-        name: "message",
-        placeholder: "Special requests or reservation dates...",
-        rows: 4,
+        name: "message",        placeholder: "Special requests or reservation dates...",        rows: 4,
       }}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=yqunxq"
+      imageSrc="https://images.unsplash.com/photo-1571896349842-33c89424de2d?q=80&w=2080&auto=format&fit=crop"
     />
   </div>
 
   <div id="footer" data-section="footer">
       <FooterLogoReveal
       logoText="Mountain Hotel Buea"
+      logoSrc="https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=2070&auto=format&fit=crop"
       leftLink={{
-        text: "Privacy Policy",
-        href: "#",
-      }}
+        text: "Privacy Policy",        href: "#"}}
       rightLink={{
-        text: "Terms of Service",
-        href: "#",
-      }}
+        text: "Terms of Service",        href: "#"}}
     />
   </div>
       </ReactLenis>
