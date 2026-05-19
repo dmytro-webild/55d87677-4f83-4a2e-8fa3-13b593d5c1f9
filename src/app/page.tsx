@@ -61,7 +61,7 @@ export default function LandingPage() {
         {
           id: "c3",          imageSrc: "https://images.unsplash.com/photo-1618773928121-c32242e63f39?q=80&w=2070&auto=format&fit=crop",          imageAlt: "Valley"},
         {
-          id: "c4",          imageSrc: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=2070&auto=format&fit=crop",          imageAlt: "Summit"},
+          id: "c4",          imageSrc: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=2070&auto=format&fit=crop&_wi=1",          imageAlt: "Summit"},
         {
           id: "c5",          imageSrc: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=2070&auto=format&fit=crop",          imageAlt: "Bathroom"},
         {
@@ -93,7 +93,7 @@ export default function LandingPage() {
         {
           id: "p2",          name: "King Suite",          price: "$250/night",          imageSrc: "https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=2074&auto=format&fit=crop"},
         {
-          id: "p3",          name: "Mountain Suite",          price: "$300/night",          imageSrc: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=2070&auto=format&fit=crop"},
+          id: "p3",          name: "Mountain Suite",          price: "$300/night",          imageSrc: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=2070&auto=format&fit=crop&_wi=2"},
         {
           id: "p4",          name: "Standard Room",          price: "$120/night",          imageSrc: "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?q=80&w=2070&auto=format&fit=crop"},
         {
