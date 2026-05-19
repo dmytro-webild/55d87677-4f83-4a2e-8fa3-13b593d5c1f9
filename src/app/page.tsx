@@ -67,27 +67,27 @@ export default function LandingPage() {
       carouselItems={[
         {
           id: "c1",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=12q9f0",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=12q9f0&_wi=1",
           imageAlt: "Mountain View",
         },
         {
           id: "c2",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=tmg39l",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=tmg39l&_wi=1",
           imageAlt: "Lounge",
         },
         {
           id: "c3",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ew4l2h",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ew4l2h&_wi=1",
           imageAlt: "Valley",
         },
         {
           id: "c4",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ou2ou5",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ou2ou5&_wi=1",
           imageAlt: "Summit",
         },
         {
           id: "c5",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=njm5v8",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=njm5v8&_wi=1",
           imageAlt: "Bathroom",
         },
         {
@@ -221,7 +221,7 @@ export default function LandingPage() {
           quote: "The view from the room was simply breathtaking. Truly the best spot in Buea.",
           tag: "Guest",
           avatarSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=59fkk7",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=12q9f0",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=12q9f0&_wi=2",
           imageAlt: "smiling guest portrait",
         },
         {
@@ -232,7 +232,7 @@ export default function LandingPage() {
           quote: "Staff were attentive and helpful throughout our stay. Excellent food as well.",
           tag: "Traveler",
           avatarSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=wn1j04",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=tmg39l",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=tmg39l&_wi=2",
           imageAlt: "smiling guest portrait",
         },
         {
@@ -243,7 +243,7 @@ export default function LandingPage() {
           quote: "Such a peaceful atmosphere, exactly what I needed to escape the city.",
           tag: "Guest",
           avatarSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=89ujto",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ew4l2h",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ew4l2h&_wi=2",
           imageAlt: "smiling guest portrait",
         },
         {
@@ -254,7 +254,7 @@ export default function LandingPage() {
           quote: "Everything from the bed to the bathroom felt high-end. 4 stars well earned.",
           tag: "Business",
           avatarSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=qyuc3q",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ou2ou5",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ou2ou5&_wi=2",
           imageAlt: "smiling guest portrait",
         },
         {
@@ -265,7 +265,7 @@ export default function LandingPage() {
           quote: "Would definitely return for another mountain trek. Highly recommend.",
           tag: "Traveler",
           avatarSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=xmv7a9",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=njm5v8",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=njm5v8&_wi=2",
           imageAlt: "smiling guest portrait",
         },
       ]}
